@@ -1,0 +1,27 @@
+# Pastas de ambiente virtual
+env/
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações pessoais locais (Prevenção redundante de segurança)
+glpi_qr_config.json
+glpi_printed_history.json
+
+# Arquivos temporários e compilações do PyInstaller (NUNCA envie para o GitHub)
+build/
+dist/
+*.spec
+*.rar
+*.zip
+
+# PDFs gerados durante testes locais
+*.pdf
+
+# Arquivos temporários de sistema
+.DS_Store
+Thumbs.db
